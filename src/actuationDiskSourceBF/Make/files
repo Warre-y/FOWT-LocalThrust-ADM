@@ -1,0 +1,3 @@
+actuationDiskSourceBF.C
+
+LIB = $(FOAM_USER_LIBBIN)/libmyActuationDisk

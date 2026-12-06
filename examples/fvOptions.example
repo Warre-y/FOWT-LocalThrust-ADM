@@ -1,0 +1,81 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvOptions;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+//libs
+//(
+//    "libmyActuationDisk.so"
+//);
+
+disk1
+{
+    type            actuationDiskSourceBF;
+//    variant         Froude;     // variableScaling;
+//    variant         variableScaling;
+
+    variant         MODEL_METHOD;
+
+    selectionMode   cellSet;
+    cellSet         rotorSet;
+    diskArea        4.5239e4;
+
+    diskDir         table;
+    diskDirCoeffs
+    {
+        file "constant/DISKDIR_FILE";
+        outOfBounds repeat;
+    }
+    Ct_amplitude    AMP_CT;
+    Ct_frequency    FREQ_CT;
+    Ct_phaseOffset  0;
+
+        //     //-- Sinusoidal Ct modulation: Ct = Ct0 + A_T*sin(2π f t + φ₀)
+        // scalar Ct_amplitude_;      //!< Thrust oscillation amplitude A_T [-]
+        // scalar Ct_frequency_;      //!< Oscillation frequency f [Hz]
+        // scalar Ct_phaseOffset_;    //!< Phase offset φ₀ [rad]
+
+    log             true;
+    writeToFile     true;
+    sink            true;
+
+    Cp              0.489;
+//    Cp              table;
+//    CpCoeffs
+//    {
+//        file            "constant/Cp_IEA15MW.dat";
+//        outOfBounds     clamp;
+//    }
+
+    Ct              0.799;
+//    Ct              table;
+//    CtCoeffs
+//    {
+//        file            "constant/Ct_IEA15MW.dat";
+//        outOfBounds     clamp;
+//    }
+
+    monitorMethod   points;
+    monitorCoeffs
+    {
+        points
+        (
+//            (-720 0 150)
+            (MONITOR_X MONITOR_Y MONITOR_Z)
+            
+        );
+    }
+}
+
+// ************************************************************************* //

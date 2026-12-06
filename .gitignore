@@ -1,0 +1,20 @@
+# OpenFOAM build artifacts
+src/**/Make/linux64*
+*.so
+*.o
+*.dep
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS / Editor
+.DS_Store
+Thumbs.db
