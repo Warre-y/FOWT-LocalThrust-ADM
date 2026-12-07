@@ -1,7 +1,7 @@
 # Wake Dynamics of a Pitching Floating Offshore Wind Turbine: A Local-Thrust Actuator Disk Approach
 
 **Author:** Warre Yacef — M.Sc. in Electromechanical Engineering: Aeronautics (BRUFACE: VUB & ULB, 2025–2026)  
-**Executive Summary:** [2-Page 2-Column Project Summary (PDF)](summary/FOWT_LocalThrust_ADM_Summary.pdf)  
+**Summary:** [2-Page 2-Column Project Summary (PDF)](summary/FOWT_LocalThrust_ADM_Summary.pdf)  
 **Full Master's Thesis:** [2026_EM-Aero_Yacef.pdf](2026_EM-Aero_Yacef.pdf)
 
 ---
@@ -56,7 +56,7 @@ FOWT-LocalThrust-ADM/
 ├── figures/                         # Selected methodology & wake-analysis figures
 └── summary/
     ├── FOWT_LocalThrust_ADM_Summary.tex
-    └── FOWT_LocalThrust_ADM_Summary.pdf   # 2-page 2-column summary (LinkedIn / showcase)
+    └── FOWT_LocalThrust_ADM_Summary.pdf
 ```
 
 ---
