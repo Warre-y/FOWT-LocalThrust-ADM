@@ -1,7 +1,8 @@
 # Wake Dynamics of a Pitching Floating Offshore Wind Turbine: A Local-Thrust Actuator Disk Approach
 
 **Author:** Warre Yacef — M.Sc. in Electromechanical Engineering: Aeronautics (BRUFACE: VUB & ULB, 2025–2026)  
-**Executive Summary:** [2-Page 2-Column Project Summary (PDF)](summary/FOWT_LocalThrust_ADM_Summary.pdf)
+**Executive Summary:** [2-Page 2-Column Project Summary (PDF)](summary/FOWT_LocalThrust_ADM_Summary.pdf)  
+**Full Master's Thesis:** [2026_EM-Aero_Yacef.pdf](2026_EM-Aero_Yacef.pdf)
 
 ---
 
@@ -39,6 +40,7 @@ This repository provides a **motion-aware, local-thrust Actuator Disk Model (`ac
 FOWT-LocalThrust-ADM/
 ├── README.md
 ├── .gitignore
+├── 2026_EM-Aero_Yacef.pdf            # Full Master's thesis manuscript
 ├── src/
 │   └── actuationDiskSourceBF/       # Custom OpenFOAM v2406 fvOption source code
 │       ├── actuationDiskSourceBF.C
@@ -49,6 +51,8 @@ FOWT-LocalThrust-ADM/
 │           └── options
 ├── examples/
 │   └── fvOptions.example            # Example system/fvOptions dictionary
+├── scripts/
+│   └── diskMovementV3.py            # Generates 6-DoF motion & diskDir tables
 ├── figures/                         # Selected methodology & wake-analysis figures
 └── summary/
     ├── FOWT_LocalThrust_ADM_Summary.tex
@@ -72,7 +76,7 @@ Include the library in your case `system/controlDict`:
 libs ("libmyActuationDisk.so");
 ```
 
-and configure `disk1` in `system/fvOptions` following [`examples/fvOptions.example`](examples/fvOptions.example).
+and configure `disk1` in `system/fvOptions` following [`examples/fvOptions.example`](examples/fvOptions.example). To generate the tabulated `6DoF` motion and `diskDir` time-series files for sinusoidal pitch, use [`scripts/diskMovementV3.py`](scripts/diskMovementV3.py).
 
 ---
 
